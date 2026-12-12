@@ -144,3 +144,7 @@ The child receives the active variant label from the parent because its own `var
 - [ ] I can reuse variants across elements with the same behavior.
 - [ ] I understand matching parent and child variant labels.
 - [ ] I name states by their purpose rather than by arbitrary numbers.
+
+## References
+
+- [Motion for React: Animation](https://motion.dev/docs/react-animation#variants)

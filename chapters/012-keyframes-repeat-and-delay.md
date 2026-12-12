@@ -123,3 +123,7 @@ In a real app, render this only while the loading state is true. The visible tex
 - [ ] I know `repeat` counts repetitions after the first run.
 - [ ] I can choose between loop and reverse behavior.
 - [ ] I use delays and infinite loops only when they help the user.
+
+## References
+
+- [Motion for React: Animation](https://motion.dev/docs/react-animation)

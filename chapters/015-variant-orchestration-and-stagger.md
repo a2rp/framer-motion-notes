@@ -135,3 +135,7 @@ The parent controls the named child states and their start times. In a real app,
 - [ ] I understand `delayChildren` and the `stagger` helper.
 - [ ] I can stagger from the first, last, or another origin.
 - [ ] I keep group animations short enough to avoid delaying interaction.
+
+## References
+
+- [Motion for React: Animation](https://motion.dev/docs/react-animation#variants)

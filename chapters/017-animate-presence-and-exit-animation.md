@@ -152,3 +152,7 @@ The close button changes React state. `AnimatePresence` lets the banner run its 
 - [ ] I use stable keys on children that may enter or leave.
 - [ ] I understand an exit animation does not replace focus or dialog behavior.
 - [ ] I keep `AnimatePresence` mounted while its child exits.
+
+## References
+
+- [AnimatePresence](https://motion.dev/docs/react-animate-presence)

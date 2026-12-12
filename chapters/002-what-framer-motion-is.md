@@ -136,3 +136,7 @@ The `role="status"` gives the notice an announced status purpose in assistive te
 - [ ] I can read `initial`, `animate`, `whileHover`, and `transition` values.
 - [ ] I know React state should represent application data.
 - [ ] I know older projects may import from `framer-motion`, while current examples use `motion/react`.
+
+## References
+
+- [Motion for React](https://motion.dev/docs/react)

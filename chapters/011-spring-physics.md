@@ -117,3 +117,7 @@ Movement uses a spring while the fade uses a predictable duration.
 - [ ] I change one spring setting at a time while tuning.
 - [ ] I know a spring is useful for physical movement but not mandatory for every property.
 - [ ] I keep React state separate from the animation's visual response.
+
+## References
+
+- [Motion for React: Transitions](https://motion.dev/docs/react-transitions)

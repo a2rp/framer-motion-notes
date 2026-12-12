@@ -114,3 +114,7 @@ The thresholds are illustrative. Tune them for the content and test with mouse a
 - [ ] I know `point`, `delta`, `offset`, and `velocity` are available in gesture info.
 - [ ] I configure `touch-action` so touch gestures behave intentionally.
 - [ ] I provide an alternate control for important swipe actions.
+
+## References
+
+- [Motion for React gestures](https://motion.dev/docs/react-gestures)

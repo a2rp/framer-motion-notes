@@ -122,3 +122,7 @@ The ref-based boundary accounts for the board's measured size. Try resizing the 
 - [ ] I understand elasticity values from 0 to 1.
 - [ ] I attach the ref to a measurable, sized container.
 - [ ] I test boundaries after responsive size changes.
+
+## References
+
+- [Motion for React drag](https://motion.dev/docs/react-drag)

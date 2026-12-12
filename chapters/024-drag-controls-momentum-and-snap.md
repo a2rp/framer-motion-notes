@@ -119,3 +119,7 @@ This visual demonstration returns the token after release. For a production feat
 - [ ] I know when snapping to the origin is appropriate.
 - [ ] I can initiate a drag from a separate handle with `useDragControls`.
 - [ ] I avoid expensive side effects on every pointer movement.
+
+## References
+
+- [Motion for React drag](https://motion.dev/docs/react-drag)

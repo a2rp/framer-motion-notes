@@ -120,3 +120,7 @@ The independent transitions let the movement feel springy while the fade stays s
 - [ ] I can set duration, easing, and delay.
 - [ ] I can use different transitions for different properties.
 - [ ] I can choose a tween for predictable timing or a spring for physical movement.
+
+## References
+
+- [Motion for React: Transitions](https://motion.dev/docs/react-transitions)

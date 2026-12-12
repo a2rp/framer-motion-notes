@@ -114,3 +114,7 @@ To animate it out, conditionally render it inside `AnimatePresence` and add an `
 - [ ] I know the difference between linear, ease-in, ease-out, and ease-in-out.
 - [ ] I can use a custom easing array when needed.
 - [ ] I keep looping animations purposeful and not distracting.
+
+## References
+
+- [Motion for React: Transitions](https://motion.dev/docs/react-transitions)

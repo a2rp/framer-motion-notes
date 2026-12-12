@@ -133,3 +133,7 @@ The button changes React state. `AnimatePresence` allows the notice's exit targe
 - [ ] I know that conditional exit animations need `AnimatePresence`.
 - [ ] I understand React state controls whether content should be rendered.
 - [ ] I use stable keys for elements that enter or leave a list.
+
+## References
+
+- [Motion for React: Animation](https://motion.dev/docs/react-animation)

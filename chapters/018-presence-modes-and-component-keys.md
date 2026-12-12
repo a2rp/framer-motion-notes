@@ -117,3 +117,7 @@ The parent supplies a `removeTask` function that updates the `tasks` state. Stab
 - [ ] I know `wait` is for a single child at a time.
 - [ ] I use stable keys that represent item identity.
 - [ ] I understand `popLayout` works well with layout animation and list reflow.
+
+## References
+
+- [AnimatePresence](https://motion.dev/docs/react-animate-presence)

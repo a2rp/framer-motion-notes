@@ -145,3 +145,7 @@ Example use: `<Notification message="Draft saved" />`. The text comes from React
 - [ ] Existing CSS classes and semantic HTML still matter.
 - [ ] React state controls application state; Motion animates visual values.
 - [ ] I use a real link or button for interactive behavior.
+
+## References
+
+- [React motion component](https://motion.dev/docs/react-motion-component)

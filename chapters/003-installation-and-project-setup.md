@@ -119,3 +119,7 @@ Render `SetupCheck` in the app. The browser should display the message, and it s
 - [ ] I imported the React API from `motion/react`.
 - [ ] I understand that package manager and lockfile should stay consistent.
 - [ ] I can identify the older `framer-motion` import in an existing project.
+
+## References
+
+- [Motion for React: Quick start](https://motion.dev/docs/react)

@@ -123,3 +123,7 @@ This is a UI demonstration; a real save should set the state from the actual req
 - [ ] I can map booleans or status values to animation targets.
 - [ ] I clamp values when the UI expects a bounded range.
 - [ ] I avoid rerendering React on every animation frame unnecessarily.
+
+## References
+
+- [Motion for React: Animation](https://motion.dev/docs/react-animation)

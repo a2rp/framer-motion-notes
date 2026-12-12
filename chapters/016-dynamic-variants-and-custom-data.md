@@ -147,3 +147,7 @@ The boolean passed to `custom` selects the starting side. In a real list, use a 
 - [ ] I know `custom` passes data into a dynamic variant.
 - [ ] I choose `stagger()` for sequencing and custom targets for per-item differences.
 - [ ] I keep variant functions deterministic and free of side effects.
+
+## References
+
+- [Motion for React: Animation](https://motion.dev/docs/react-animation#variants)

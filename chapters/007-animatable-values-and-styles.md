@@ -117,3 +117,7 @@ The visible bar grows to 75 percent and the ARIA attributes expose the same valu
 - [ ] I know transform movement does not change the element's layout space.
 - [ ] I separate stable CSS styling from values that animate.
 - [ ] I choose compatible values and test mixed units in the real layout.
+
+## References
+
+- [Motion for React: Animation](https://motion.dev/docs/react-animation)

@@ -107,3 +107,7 @@ Test with a mouse, touch device, and keyboard Tab key. The button should remain 
 - [ ] I provide feedback for keyboard focus as well as pointer interaction.
 - [ ] I do not make hover the only way to discover an essential action.
 - [ ] I test nested controls and reduced-motion behavior.
+
+## References
+
+- [Motion for React gestures](https://motion.dev/docs/react-gestures)

@@ -123,3 +123,7 @@ Scroll the summary into and out of view to verify it enters only once. Test with
 - [ ] I can use `once`, `amount`, `margin`, and a custom scroll root.
 - [ ] I know when to use a continuous scroll-linked animation instead.
 - [ ] I preserve readable content and test different viewport sizes.
+
+## References
+
+- [Motion for React: useInView](https://motion.dev/docs/react-use-in-view)

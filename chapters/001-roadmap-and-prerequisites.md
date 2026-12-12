@@ -108,3 +108,7 @@ The `<button>` provides keyboard and assistive-technology behavior. Motion adds 
 - [ ] I understand that motion decorates interface behavior; it does not replace React state.
 - [ ] I can run a small React example and inspect the result.
 - [ ] I can explain why an animation should help communicate a change.
+
+## References
+
+- [Motion for React: Quick start](https://motion.dev/docs/react)

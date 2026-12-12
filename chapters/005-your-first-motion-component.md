@@ -133,3 +133,7 @@ The panel enters from the left and becomes visible. The heading gives the sectio
 - [ ] I understand the roles of `initial`, `animate`, and `transition`.
 - [ ] I can animate an element on mount and when React state changes.
 - [ ] I can debug a simple animation that does not appear.
+
+## References
+
+- [React motion component](https://motion.dev/docs/react-motion-component)

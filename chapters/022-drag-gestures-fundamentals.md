@@ -98,3 +98,7 @@ In a real carousel, use this with boundaries and visible previous/next controls 
 - [ ] I can add a `whileDrag` state for feedback.
 - [ ] I know Motion drag moves interface elements and is not file drop handling.
 - [ ] I consider touch scrolling and provide alternatives for essential drag actions.
+
+## References
+
+- [Motion for React drag](https://motion.dev/docs/react-drag)

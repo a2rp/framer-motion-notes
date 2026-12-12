@@ -138,3 +138,7 @@ The visible multiplication sign is decorative because the button has an accessib
 - [ ] I keep actions operable without hover.
 - [ ] I preserve clear focus-visible styling.
 - [ ] I provide meaningful accessible names for icon-only controls.
+
+## References
+
+- [Motion for React gestures](https://motion.dev/docs/react-gestures)

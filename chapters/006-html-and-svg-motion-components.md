@@ -123,3 +123,7 @@ The path shape and its stroke form the check. `pathLength` animates how much of 
 - [ ] I know Motion supports SVG elements such as circles and paths.
 - [ ] I can provide accessible names or hide decorative graphics appropriately.
 - [ ] I can identify when a small CSS transition may be sufficient.
+
+## References
+
+- [React motion component](https://motion.dev/docs/react-motion-component)
