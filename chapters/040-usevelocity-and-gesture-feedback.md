@@ -176,3 +176,7 @@ The output ranges keep the effect subtle and bounded. For touch screens, preserv
 - [ ] I can map signed velocity to a small visual response.
 - [ ] I clamp effects so fast gestures do not create extreme styles.
 - [ ] I can build and explain the solved speed-reactive card.
+
+## References
+
+- [Motion values](https://motion.dev/docs/react-motion-value)

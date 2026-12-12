@@ -170,3 +170,7 @@ This is a visual practice widget, not a complete accessible range control. In a 
 - [ ] I know when CSS alone is sufficient.
 - [ ] I keep CSS transitions specific rather than using `transition-all` blindly.
 - [ ] I can build and explain the solved progress widget.
+
+## References
+
+- [Motion for React: Animation](https://motion.dev/docs/react-animation)

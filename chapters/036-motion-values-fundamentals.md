@@ -112,3 +112,7 @@ The Motion value controls the dot's visual x-position. The button uses its `.set
 - [ ] I can connect it to a motion component's style or SVG attribute.
 - [ ] I know `.get()` reads a snapshot and `.set()` updates the value.
 - [ ] I choose React state for application state and Motion values for continuous visual state.
+
+## References
+
+- [Motion values](https://motion.dev/docs/react-motion-value)

@@ -188,3 +188,7 @@ For production, check the exact behavior of conditional content during exit: if 
 - [ ] I provide a reduced-motion alternative.
 - [ ] I keep status information available without animation.
 - [ ] I can build and explain the solved disclosure.
+
+## References
+
+- [useReducedMotion](https://motion.dev/docs/react-use-reduced-motion)

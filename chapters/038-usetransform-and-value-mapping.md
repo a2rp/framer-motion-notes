@@ -206,3 +206,7 @@ To make this a real swipe-dismiss card, add a separate decision when release vel
 - [ ] I can derive values with a callback.
 - [ ] I can use one source MotionValue for several visual effects.
 - [ ] I can build and explain the solved product card.
+
+## References
+
+- [useTransform](https://motion.dev/docs/react-use-transform)

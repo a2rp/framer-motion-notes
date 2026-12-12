@@ -134,3 +134,7 @@ The SVG path uses cubic curves. Motion animates only the visible length of the e
 - [ ] I understand a progress percentage must be converted to 0–1.
 - [ ] I can combine a track and a progress stroke in one SVG.
 - [ ] I label informative graphics and expose progress values accessibly.
+
+## References
+
+- [Motion for React: SVG animations](https://motion.dev/docs/react-svg-animation)

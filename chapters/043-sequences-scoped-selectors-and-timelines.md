@@ -175,3 +175,7 @@ For clarity, apply initial opacity and transform states with CSS or Motion initi
 - [ ] I can stagger a group using a stagger helper or variants.
 - [ ] I prevent repeated sequence starts from fighting each other.
 - [ ] I can build and explain the solved onboarding timeline.
+
+## References
+
+- [useAnimate](https://motion.dev/docs/react-use-animate)

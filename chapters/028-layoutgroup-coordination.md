@@ -116,3 +116,7 @@ Each row scopes its marker with a different group ID. Add CSS for `.marker` to p
 - [ ] I can use `LayoutGroup` around related layout animations.
 - [ ] I namespace repeated `layoutId` values with unique group IDs.
 - [ ] I keep groups scoped to elements that actually interact visually.
+
+## References
+
+- [Motion layout animations](https://motion.dev/docs/react-layout-animations)

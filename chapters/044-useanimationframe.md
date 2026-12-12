@@ -180,3 +180,7 @@ The marker is decorative, so the text communicates why it is absent when reduced
 - [ ] I use MotionValues rather than React renders for frame-by-frame visuals.
 - [ ] I can pause or unmount unnecessary loops.
 - [ ] I can respect reduced-motion preferences.
+
+## References
+
+- [useAnimationFrame](https://motion.dev/docs/react-use-animation-frame)

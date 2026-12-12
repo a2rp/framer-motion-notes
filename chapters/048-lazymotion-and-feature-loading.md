@@ -151,3 +151,7 @@ Check that the selected features include the behaviors you use in your installed
 - [ ] I select a feature bundle that contains the required behavior.
 - [ ] I inspect the real production bundle after changing loading strategy.
 - [ ] I can build and explain the solved lazy card.
+
+## References
+
+- [LazyMotion](https://motion.dev/docs/react-lazy-motion)

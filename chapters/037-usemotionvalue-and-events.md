@@ -242,3 +242,7 @@ The button is positioned by the MotionValue. React state is used only for the te
 - [ ] I clean up manual subscriptions created in effects.
 - [ ] I keep frame-by-frame visual updates in MotionValues where possible.
 - [ ] I can build and explain the solved drag readout.
+
+## References
+
+- [Motion values](https://motion.dev/docs/react-motion-value)

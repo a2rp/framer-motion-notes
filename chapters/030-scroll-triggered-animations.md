@@ -118,3 +118,7 @@ For video playback, use the same boolean to pause offscreen media and handle pla
 - [ ] I can choose between `whileInView` and the `useInView` hook.
 - [ ] I set a threshold appropriate for element size and screen size.
 - [ ] I avoid using motion to delay access to essential content.
+
+## References
+
+- [Motion for React: useInView](https://motion.dev/docs/react-use-in-view)

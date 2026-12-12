@@ -192,3 +192,7 @@ export default function SmoothSlider() {
 - [ ] I understand stiffness, damping, and mass at a basic level.
 - [ ] I can decide whether extra spring smoothing helps or adds delay.
 - [ ] I can build and explain the solved slider.
+
+## References
+
+- [useSpring](https://motion.dev/docs/react-use-spring)

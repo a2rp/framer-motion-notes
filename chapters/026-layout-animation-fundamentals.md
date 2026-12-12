@@ -100,3 +100,7 @@ React owns the count and toggle. Motion animates the changed layout. Try placing
 - [ ] I update content/order with React and use Motion for visual transitions.
 - [ ] I keep stable keys on reordering items.
 - [ ] I can use `layout="position"` or child `layout` to handle scaling artifacts.
+
+## References
+
+- [Motion layout animations](https://motion.dev/docs/react-layout-animations)

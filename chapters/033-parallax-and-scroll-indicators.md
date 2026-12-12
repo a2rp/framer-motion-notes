@@ -140,3 +140,7 @@ Check that the bar does not cover a fixed header and does not intercept clicks. 
 - [ ] I leave enough overscan for moving clipped imagery.
 - [ ] I use transforms for smooth progress and depth effects.
 - [ ] I keep indicators accessible and parallax motion restrained.
+
+## References
+
+- [Motion for React: useScroll](https://motion.dev/docs/react-use-scroll)

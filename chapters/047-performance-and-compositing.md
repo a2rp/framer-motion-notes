@@ -146,3 +146,7 @@ The marker movement stays in Motion. React only updates when the zone changes ra
 - [ ] I use `will-change` sparingly.
 - [ ] I animate layout only when it communicates a real change.
 - [ ] I can build and explain the solved efficient marker.
+
+## References
+
+- [Motion performance](https://motion.dev/docs/performance)

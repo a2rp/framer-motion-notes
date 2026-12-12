@@ -203,3 +203,7 @@ If a caller needs a warning that requires immediate attention, choose the approp
 - [ ] I can type and share variants.
 - [ ] I avoid `any` and over-generalized wrappers.
 - [ ] I can build and explain the solved typed notice.
+
+## References
+
+- [React motion component](https://motion.dev/docs/react-motion-component)

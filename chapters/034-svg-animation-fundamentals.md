@@ -119,3 +119,7 @@ The text communicates state even if the animation is not perceived. `initial={fa
 - [ ] I can animate SVG attributes through `motion.*` elements.
 - [ ] I use React's camelCase names for SVG attributes.
 - [ ] I provide accessible text or hide decorative SVGs.
+
+## References
+
+- [Motion for React: SVG animations](https://motion.dev/docs/react-svg-animation)

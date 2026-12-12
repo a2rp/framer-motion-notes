@@ -161,3 +161,7 @@ The card's drag position is also visible. If you want only the highlight to move
 - [ ] I can bound values and include correct units.
 - [ ] I use direct Motion styles for ordinary transforms when possible.
 - [ ] I can build and explain the solved spotlight card.
+
+## References
+
+- [useMotionTemplate](https://motion.dev/docs/react-use-motion-template)

@@ -123,3 +123,7 @@ The selected background disappears from one button and appears in another with t
 - [ ] I use the same stable ID only for visual representations of the same item.
 - [ ] I understand shared transitions do not replace React selection state.
 - [ ] I preserve keyboard and accessible selected-state feedback.
+
+## References
+
+- [Motion layout animations](https://motion.dev/docs/react-layout-animations)

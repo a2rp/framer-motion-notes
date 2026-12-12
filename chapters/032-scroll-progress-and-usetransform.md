@@ -102,3 +102,7 @@ The output stays at its final endpoint after the input range ends. Try scrolling
 - [ ] I keep each input range aligned with its corresponding output values.
 - [ ] I use section refs when local progress is more meaningful than page progress.
 - [ ] I avoid unbounded motion that could carry content off screen.
+
+## References
+
+- [Motion for React: useTransform](https://motion.dev/docs/react-use-transform)

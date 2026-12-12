@@ -102,3 +102,7 @@ Update `tasks` in React to insert or reorder a row. Scroll the board before chan
 - [ ] I use `layoutRoot` for fixed-position roots with layout-animated content.
 - [ ] I understand why scale transforms can distort children.
 - [ ] I test scrollbars, overflow, and positioning contexts during layout animations.
+
+## References
+
+- [Motion layout animations](https://motion.dev/docs/react-layout-animations)

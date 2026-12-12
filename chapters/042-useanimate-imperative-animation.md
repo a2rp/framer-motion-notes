@@ -213,3 +213,7 @@ The message is exposed with `role="status"` so assistive technology can announce
 - [ ] I can sequence work with `async` and `await`.
 - [ ] I can stop an animation using its returned controls.
 - [ ] I can build and explain the solved accessible form feedback.
+
+## References
+
+- [useAnimate](https://motion.dev/docs/react-use-animate)

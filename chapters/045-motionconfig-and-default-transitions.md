@@ -150,3 +150,7 @@ The alert overrides the default duration because it serves a different purpose. 
 - [ ] I understand the purpose of reduced-motion configuration.
 - [ ] I keep global defaults simple and purposeful.
 - [ ] I can build and explain the solved control panel.
+
+## References
+
+- [MotionConfig](https://motion.dev/docs/react-motion-config)

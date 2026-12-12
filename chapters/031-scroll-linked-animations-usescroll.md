@@ -128,3 +128,7 @@ The progress bar is decorative; the article remains readable whether or not the 
 - [ ] I can track the viewport or a ref-based element/container.
 - [ ] I understand the basic meaning of target/container offsets.
 - [ ] I attach refs to real DOM elements and use Motion values directly.
+
+## References
+
+- [Motion for React: useScroll](https://motion.dev/docs/react-use-scroll)
