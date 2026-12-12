@@ -151,3 +151,7 @@ If your application has nested layouts, test navigation across each boundary. A 
 - [ ] I keep transitions brief and respect reduced motion.
 - [ ] I preserve native router links and focus behavior.
 - [ ] I can build and explain the solved route fade.
+
+## References
+
+- [AnimatePresence](https://motion.dev/docs/react-animate-presence)

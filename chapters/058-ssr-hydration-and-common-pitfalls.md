@@ -160,3 +160,7 @@ The heading uses deterministic values and no browser APIs. The button is a Clien
 - [ ] I can use `initial={false}` when entrance motion is not appropriate.
 - [ ] I can troubleshoot exit, layout, and CSS transition conflicts.
 - [ ] I can build and explain the solved stable components.
+
+## References
+
+- [React motion component](https://motion.dev/docs/react-motion-component)

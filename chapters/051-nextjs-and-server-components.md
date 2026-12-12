@@ -221,3 +221,7 @@ The server page owns loading; the client list owns the interactive completion st
 - [ ] I load server data on the server and pass serializable props.
 - [ ] I avoid unstable values in server-rendered initial markup.
 - [ ] I can build and explain the solved lesson list.
+
+## References
+
+- [Motion for React: Next.js](https://motion.dev/docs/react-quick-start#nextjs)

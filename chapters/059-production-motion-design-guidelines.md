@@ -145,3 +145,7 @@ Review the component with the checklist: status text exists, reduced motion is c
 - [ ] Reduced motion, keyboard, touch, and interruption are tested.
 - [ ] Animations do not delay essential content or actions.
 - [ ] I can build and review the solved production notice.
+
+## References
+
+- [Motion accessibility and reduced motion](https://motion.dev/docs/react-use-reduced-motion)

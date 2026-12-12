@@ -257,3 +257,7 @@ You have practiced declarative animation, MotionValues, transitions, gestures, l
 - [ ] I can build reusable accessible patterns.
 - [ ] I can test behavior and debug common issues.
 - [ ] I can review the interface for reduced motion and performance.
+
+## References
+
+- [Motion for React documentation](https://motion.dev/docs/react)

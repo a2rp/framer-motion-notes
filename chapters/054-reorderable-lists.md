@@ -187,3 +187,7 @@ The buttons and drag gestures update the same state list. For a long production 
 - [ ] I can create a visible drag handle.
 - [ ] I provide keyboard alternatives to dragging.
 - [ ] I can build and explain the solved task list.
+
+## References
+
+- [Motion for React: Reorder](https://motion.dev/docs/react-reorder)

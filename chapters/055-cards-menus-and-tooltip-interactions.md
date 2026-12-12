@@ -219,3 +219,7 @@ This uses regular buttons in a group, so native Tab navigation works. A producti
 - [ ] I do not claim menu semantics without implementing their keyboard behavior.
 - [ ] I make tooltips available on focus as well as hover.
 - [ ] I can build and explain the solved action popover.
+
+## References
+
+- [Motion for React gestures](https://motion.dev/docs/react-gestures)

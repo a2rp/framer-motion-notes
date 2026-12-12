@@ -224,3 +224,7 @@ export default function Faq() {
 - [ ] I understand that dialog animation does not implement dialog behavior.
 - [ ] I use short, reduced-motion-aware transitions.
 - [ ] I can build and explain the solved FAQ.
+
+## References
+
+- [Motion for React: Animation](https://motion.dev/docs/react-animation)

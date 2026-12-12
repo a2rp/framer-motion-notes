@@ -194,3 +194,7 @@ The example uses a basic email check for learning; production validation should 
 - [ ] I expose saving and success states with text.
 - [ ] I keep field movement subtle and predictable.
 - [ ] I can build and explain the solved signup form.
+
+## References
+
+- [Motion for React gestures](https://motion.dev/docs/react-gestures)

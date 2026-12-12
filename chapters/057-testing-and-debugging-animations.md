@@ -138,3 +138,7 @@ This assumes the component exports `DetailsDisclosure` and uses the accessible l
 - [ ] I test gestures and layout in a real browser.
 - [ ] I can debug imports, values, keys, presence, and CSS conflicts.
 - [ ] I can write and explain the solved disclosure test.
+
+## References
+
+- [Motion for React: Animation](https://motion.dev/docs/react-animation)
